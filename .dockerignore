@@ -1,0 +1,10 @@
+.git
+data
+archive-restore
+.venv
+__pycache__
+**/__pycache__
+.env*
+*.pem
+*.key
+tests

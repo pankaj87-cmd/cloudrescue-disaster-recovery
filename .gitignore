@@ -1,0 +1,23 @@
+# Runtime data and credentials
+/data/
+/archive-restore/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.env
+.env*
+.aws/
+*.pem
+*.key
+*.tfstate*
+.terraform/
+# Python / editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+.vscode/
+.idea/
